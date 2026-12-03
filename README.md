@@ -45,7 +45,8 @@ when a new version is out and opens its download.
 - **You stay in control.** Every change lands in Review with its branch, screenshots and summary.
   Approve it, ask for changes or reject it.
 - **A built-in Asset Vault.** 4,000+ Roblox-ready models, rigs, VFX, sounds and UI kits, indexed
-  so agents can find and use them. Pro plans sync the full packs.
+  so agents can find and use them. Community includes the free Starter Vault (~200 assets) and
+  your own imports; Pro, Founder Pass and Studio unlock the full Pro Vault.
 - **Your plan, your machine.** Agents run on your own Claude Code (or Codex) sign-in. Your games
   and data stay on your computer, and everything local keeps working offline.
 
@@ -61,7 +62,8 @@ when a new version is out and opens its download.
    plugin in one click, and adds your first game: a new one, or a Rojo project you already have.
 4. **Ask the Lead** for what you want made, then follow the work on Home and approve it in Review.
 5. **Optional:** sign in from **Settings → Account & License** to unlock your plan. Without a
-   license PulseForge runs as Community: free, with up to 2 games and 1 Studio lane.
+   license PulseForge runs as Community: free, with up to 2 games, 1 Studio lane and the Starter
+   Vault (sign in with a free account, then sync it in **Library → Packs & Sync**).
 
 ## Requirements
 
