@@ -22,6 +22,37 @@
 
 </div>
 
+## What's New in 0.1.4
+
+**[Download PulseForge 0.1.4](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.4)** · Already installed? PulseForge offers the update by itself.
+
+- **Roblox Studio, found and launched for you.** PulseForge finds Roblox Studio on its own on
+  Windows and macOS, opens your game in a Studio lane as soon as an agent needs one, and lanes start
+  by themselves when you create a game. No path to paste, no lane to start by hand.
+- **Self-healing lanes.** Studio is looked up fresh before every launch, so a Roblox update that
+  moves it never breaks your lanes, and the Bridge plugin is installed or updated before every lane
+  starts. If an install is broken, Settings → Integrations says what's wrong and offers a one-click
+  repair.
+- **Native Codex routing.** Switch any agent between Claude and Codex on the Team tab and its
+  queued tasks follow. An agent set to Codex runs on Codex (natively on Windows) and never quietly
+  falls back to Claude, so it can't use up your Claude plan. If Codex isn't ready, the task says why
+  and how to fix it. Codex usage shows on its own meter.
+- **Windows title bar fix.** The header no longer runs under the window's minimize, maximize and
+  close buttons.
+- **1-click Genre Starters.** New Game has Racing, Martial Arts / Fighting and Stealth / Heist
+  genres, plus four ready-to-go starters: Street Racing (Midnight Touge), Martial Arts PvP, Stealth
+  Heist and Stylized Fantasy. Community gets the genre and pitch; Pro Vault adds the matching
+  Visual Set.
+- **In-place FBX updates.** Re-uploading an `.fbx` model through Open Cloud updates the existing
+  Roblox asset and keeps its asset ID, instead of piling up a new asset for every revision.
+  Your Open Cloud key never reaches the agents or the logs.
+- **Hard Visual QA gate.** Visual work only reaches Review after it's checked in PC and iPhone 15/16
+  screenshots for clipping, silhouette contrast, lighting readability and HUD overlap with the
+  thumbstick and jump button. PulseForge makes one automatic fix-and-recheck pass; anything still
+  failing is flagged for you in Review.
+
+See the [full release notes](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.4).
+
 ## Download
 
 Get the installer for your computer from the [latest release](https://github.com/ZeroPulseDev/pulseforge-releases/releases/latest).
@@ -70,8 +101,8 @@ when a new version is out and opens its download.
 - **macOS 13 Ventura or later** (Apple Silicon or Intel), or **Windows 10 / 11 (64-bit)**
 - **[Roblox Studio](https://create.roblox.com/)**
 - **[Claude Code](https://docs.claude.com/en/docs/claude-code/setup)** signed in with your own
-  plan. The [Codex CLI](https://github.com/openai/codex) is optional: roles that use it fall back to
-  Claude.
+  plan. The [Codex CLI](https://github.com/openai/codex) is optional: switch any agent to it on the
+  Team tab. An agent set to Codex waits for Codex rather than running on Claude.
 - **[Git](https://git-scm.com/)**, for the agents' branches and merges
 - *Optional:* [Rojo 7](https://rojo.space/) for live sync into Studio lanes,
   [Ollama](https://ollama.com/) for free local asset tagging, and [ffmpeg](https://ffmpeg.org/)
