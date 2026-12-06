@@ -22,6 +22,24 @@
 
 </div>
 
+## What's New in 0.1.6
+
+**[Download PulseForge 0.1.6](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.6)** · Already installed? PulseForge offers the update by itself.
+
+- **Settings is always visible.** **Settings** now sits in its own row right above **Usage Guard**,
+  in both the full sidebar and the slim icon rail. On smaller screens the menu list scrolls, its edges
+  fade out gently, and nothing at the top gets cut off.
+- **Clear message when Codex is missing.** Home, Settings and the docs now all say the same thing:
+  agents set to Codex wait until Codex is installed, and never quietly switch to Claude.
+- **Find any effect fast.** **Create → VFX** has a search bar that stays at the top as you scroll.
+  It has one row of element filters (Inferno, Glacier, Thunder and more) and a type dropdown, and
+  it covers all 408 ready-made effects.
+- **Winter Frost on the Lead tab.** The Lead tab's message box now gets the same frosted look and
+  falling snow as Home's. A new install turns Winter Frost on by itself every day from Dec 1 to
+  Dec 31.
+
+See the [full release notes](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.6).
+
 ## What's New in 0.1.5
 
 **[Download PulseForge 0.1.5](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.5)** · Already installed? PulseForge offers the update by itself.
