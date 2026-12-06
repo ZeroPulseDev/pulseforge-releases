@@ -22,6 +22,29 @@
 
 </div>
 
+## What's New in 0.1.5
+
+**[Download PulseForge 0.1.5](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.5)** · Already installed? PulseForge offers the update by itself.
+
+- **Snapshots and 1-click rollback.** PulseForge saves a `.rbxl` snapshot of your place before every
+  agent run. If you don't like a change, press **Restore Snapshot** on Review to put the place back.
+- **Smarter playtests.** Each failed playtest is labeled either a **Game Bug** or a **Harness Flake**,
+  using fixed rules, so you know which failures need your attention. A new layout probe checks your UI
+  on a landscape `852×393` phone screen for clipped panels and overlapping buttons.
+- **Bridge 2.5.0 live write lock.** When you select, click or drag in Roblox Studio, agents pause
+  their edits until you're done. They never fight your cursor.
+- **Clearer, cheaper, easier to steer.**
+  - The UI has higher contrast and meets WCAG contrast guidelines.
+  - **Usage Guard** shows how much of each plan you've used. **Save Cloud Usage** mode runs one agent
+    at a time and cuts down on retries.
+  - On the Team tab, you can switch every agent's engine at once.
+  - When a plan is almost used up, one click moves waiting work to another engine.
+- **A fresh look.** The frosted-glass sidebar now collapses (`Ctrl+B` / `⌘B`). In December you can
+  turn on the **Winter Frost** theme with `❄`. It uses 0% GPU while PulseForge isn't the focused
+  window.
+
+See the [full release notes](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.5).
+
 ## What's New in 0.1.4
 
 **[Download PulseForge 0.1.4](https://github.com/ZeroPulseDev/pulseforge-releases/releases/tag/v0.1.4)** · Already installed? PulseForge offers the update by itself.
